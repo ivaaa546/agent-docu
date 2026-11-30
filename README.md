@@ -4,7 +4,7 @@
 
 ---
 
-## ✨ Características Principales
+## Características Principales
 
 - 🧠 **Arquitectura RAG Local:** Búsqueda semántica precisa sobre tus propios documentos Markdown.
 - ⚡ **Streaming en Tiempo Real:** Respuestas fluidas token por token mediante **Server-Sent Events (SSE)**.
